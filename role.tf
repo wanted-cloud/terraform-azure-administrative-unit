@@ -1,4 +1,4 @@
-data "azuread_directory_role" "this" {
+resource "azuread_directory_role" "this" {
   for_each     = { for role, members in var.roles : role => role }
   display_name = each.value
 }
@@ -18,7 +18,7 @@ resource "azuread_administrative_unit_role_member" "this" {
       member = item.member
     }
   }
-  role_object_id                = data.azuread_directory_role.this[each.value.role].object_id
+  role_object_id                = azuread_directory_role.this[each.value.role].object_id
   administrative_unit_object_id = azuread_administrative_unit.this.object_id
   member_object_id              = each.value.member
 
