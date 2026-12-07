@@ -21,13 +21,13 @@ Terraform building block taking care of Azure Entra ID Administrative Unit resou
 
 The following requirements are needed by this module:
 
-- <a name="requirement_azuread"></a> [azuread](#requirement\_azuread) (~> 3.4.0)
+- <a name="requirement_azuread"></a> [azuread](#requirement\_azuread) (3.9.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azuread"></a> [azuread](#provider\_azuread) (~> 3.4.0)
+- <a name="provider_azuread"></a> [azuread](#provider\_azuread) (3.9.0)
 
 ## Required Inputs
 
@@ -111,10 +111,10 @@ Description: The object of the created Administrative Unit.
 
 The following resources are used by this module:
 
-- [azuread_administrative_unit.this](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/administrative_unit) (resource)
-- [azuread_administrative_unit_member.this](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/administrative_unit_member) (resource)
-- [azuread_administrative_unit_role_member.this](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/resources/administrative_unit_role_member) (resource)
-- [azuread_directory_role.this](https://registry.terraform.io/providers/hashicorp/azuread/latest/docs/data-sources/directory_role) (data source)
+- [azuread_administrative_unit.this](https://registry.terraform.io/providers/hashicorp/azuread/3.9.0/docs/resources/administrative_unit) (resource)
+- [azuread_administrative_unit_member.this](https://registry.terraform.io/providers/hashicorp/azuread/3.9.0/docs/resources/administrative_unit_member) (resource)
+- [azuread_administrative_unit_role_member.this](https://registry.terraform.io/providers/hashicorp/azuread/3.9.0/docs/resources/administrative_unit_role_member) (resource)
+- [azuread_directory_role.this](https://registry.terraform.io/providers/hashicorp/azuread/3.9.0/docs/resources/directory_role) (resource)
 
 ## Usage
 
